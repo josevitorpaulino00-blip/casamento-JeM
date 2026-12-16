@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maria Luíza & José Victor — 09 de agosto de 2027</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Montserrat:wght@200;300;400;500;700&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute"><filter id="wc"><feTurbulence baseFrequency=".035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="9"/><feGaussianBlur stdDeviation=".8"/></filter></svg>
+<canvas id="petals"></canvas>
+<button class="theme" id="theme" aria-label="Alternar tema">🌙</button>
+
+
+
+<section class="hero" id="inicio">
+      <p class="eyebrow">Têm o prazer de convidar para a celebração do seu casamento</p>
+  <img class="arch" id="venue" alt="Villa Vezzane em aquarela">
+  <h1 class="gold">Maria Luíza</h1><div class="script and">and</div><h1 class="gold">José Victor</h1>
+  <div class="meta"><span>09 · 08 · 2027</span><i></i><span>Segunda-feira</span><i></i><span>15h30</span></div>
+  <p>Villa Vezzane · Mairiporã/SP</p>
+  <div class="script verse">1 Coríntios 13:4-7</div>
+</section>
+
+<section id="contagem">
+  <p class="eyebrow rv">Falta pouco</p><h2 class="rv">Contagem regressiva</h2>
+  <div class="count rv" id="count"></div>
+  <div class="script big rv" id="msg"></div>
+  <a class="btn rv" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Casamento+Maria+Lu%C3%ADza+%26+Jos%C3%A9+Victor&amp;dates=20270809T183000Z/20270809T213000Z&amp;location=Villa+Vezzane,+Rua+Benedito+Fontana+510,+Mairipor%C3%A3">Salvar na agenda</a>
+</section>
+
+<section id="retrospectiva">
+  <p class="eyebrow rv">Nossa história</p><h2 class="rv">Retrospectiva</h2>
+  <div class="path rv" id="path"><i class="bar" id="bar"></i></div>
+  <div class="story rv"><div class="pol" id="pol"></div><div class="tx" id="tx"></div></div>
+  <div class="nav"><button class="btn" id="prev">← Anterior</button><button class="btn fill" id="next">Próximo →</button></div>
+</section>
+
+<section id="roteiro">
+  <p class="eyebrow rv">Nossos dias</p><h2 class="rv">Roteiro</h2>
+  <div class="tl rv">
+    <div><span>🥂</span><b>Coquetel de boas-vindas</b><small>15h30</small></div>
+    <div><span>💍</span><b>Cerimônia</b><small>16h00</small></div>
+    <div><span>🍽️</span><b>Jantar</b><small>17h00</small></div>
+    <div><span>📷</span><b>Sessão de fotos</b><small>18h30</small></div>
+  </div>
+</section>
+
+<section id="detalhes">
+  <p class="eyebrow rv">Detalhes</p><h2 class="rv">Informações</h2>
+  <div class="grid rv">
+    <div class="info"><h3>Cerimônia &amp; Jantar</h3>Logo após a cerimônia, receberemos os convidados para um jantar especial de comemoração.</div>
+    <div class="info"><h3>Dresscode</h3>Vista o seu melhor sorriso e venha celebrar conosco. O mais importante é você se sentir confortável e feliz!</div>
+    <div class="info"><h3>Local</h3>Villa Vezzane<br>Rua Benedito Fontana, 510<br>Parque Suíço – Mairiporã/SP<br><br><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Villa+Vezzane+Rua+Benedito+Fontana+510+Mairipor%C3%A3">Abrir no mapa</a></div>
+  </div>
+</section>
+
+<section id="presentes">
+  <p class="eyebrow rv">Lista de presentes</p><h2 class="rv">Presenteie os noivos</h2>
+  <p class="rv" style="max-width:520px;margin:-14px auto 26px;color:var(--mute)">Escolha uma ideia (prometemos aproveitar com muito carinho) e pague pelo PIX.</p>
+  <div class="chips rv" id="chips"></div>
+  <div class="grid" id="gifts"></div>
+</section>
+
+<section id="rsvp">
+  <p class="eyebrow rv">Confirmação até 1º de março</p><h2 class="rv">Confirme sua presença</h2>
+  <form id="rf" class="rv"><input id="rn" placeholder="Seu nome completo" required>
+    <select id="rs"><option value="s">Estarei lá! 🎉</option><option value="n">Infelizmente não poderei ir</option></select>
+    <select id="rq"><option>1 pessoa</option><option>2 pessoas</option><option>3 pessoas</option><option>4 pessoas</option></select>
+    <button class="btn fill" type="submit">Enviar pelo WhatsApp</button></form>
+</section>
+
+<section id="recados">
+  <p class="eyebrow rv">Mural</p><h2 class="rv">Deixe um recado</h2>
+  <form id="form" class="rv"><input id="nm" placeholder="Seu nome" maxlength="40" required><textarea id="ms" rows="3" placeholder="Sua mensagem para os noivos" maxlength="240" required></textarea><button class="btn fill" type="submit">Enviar recado</button></form>
+  <div class="msgs" id="msgs"></div>
+</section>
+
+<footer><div class="frow" id="frow"></div><div class="script gold" style="font-size:3.2rem">Maria Luíza &amp; José Victor</div><p style="color:var(--mute)">Obrigado por fazer parte do nosso dia ✨</p></footer>
+
+<div class="modal" id="modal"><div class="box">
+  <div style="font-size:3.4rem" id="mE"></div><h3 id="mT" style="font-size:1.8rem"></h3><div class="val" id="mV"></div>
+  <p style="font-size:.8rem;color:var(--mute);margin:10px 0 0">Chave PIX dos noivos</p><div class="key" id="pix"></div>
+  <button class="btn fill" id="copy">Copiar chave</button>
+  <p style="font-size:.78rem;color:var(--mute);margin:16px 0 8px">Depois de pagar, avise os noivos:</p><a class="btn" id="wa" target="_blank" rel="noopener">Enviar aviso</a>
+  <p><button class="btn" id="close" style="border-color:transparent;font-size:.6rem">Fechar</button></p>
+</div></div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

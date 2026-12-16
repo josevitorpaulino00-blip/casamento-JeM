@@ -1,0 +1,32 @@
+SITE DE CASAMENTO — MARIA LUÍZA & JOSÉ VICTOR
+=============================================
+
+COMO ABRIR
+  Dê dois cliques em index.html (abre no navegador).
+  Precisa de internet só para carregar as fontes do Google.
+
+ESTRUTURA
+  index.html        -> estrutura da página
+  css/style.css     -> cores, fontes e visual
+  js/script.js      -> contagem regressiva, retrospectiva, presentes, mural
+  img/venue.webp    -> aquarela da Villa Vezzane
+  img/flores/       -> flores aquarela e ícones do roteiro
+
+O QUE EDITAR (no início de js/script.js, no bloco "EDITE AQUI")
+  PIX_KEY   -> coloque a chave PIX dos noivos
+  WA        -> WhatsApp para confirmação e avisos (formato 5519999999999)
+  DATE      -> data e hora do casamento
+  GIFTS     -> ideias de presentes (emoji, título, descrição e valor)
+  STORY     -> datas e textos da retrospectiva
+
+FOTOS DOS PRESENTES
+  O site tenta, nesta ordem: 1) sua foto em img/presentes/<nome>.jpg,
+  2) o link de foto do presente, 3) uma foto genérica por palavra-chave,
+  4) o emoji. Veja os nomes de arquivo e links de busca em img/presentes/LEIA-ME.txt.
+
+COLOCAR NO AR (grátis)
+  Netlify Drop (app.netlify.com/drop): arraste a PASTA inteira.
+  Também funciona no GitHub Pages ou Vercel.
+
+OBSERVAÇÃO
+  O mural de recados salva apenas no aparelho de quem escreve.
