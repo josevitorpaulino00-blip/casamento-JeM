@@ -1,0 +1,29 @@
+SITE DE CASAMENTO - MARIA LUIZA & JOSE VICTOR
+
+COMO ABRIR: de dois cliques em index.html (precisa de internet so para carregar as fontes do Google).
+
+COMO TROCAR AS FOTOS: a pasta assets/fotos tem imagens ilustradas provisorias (.svg).
+Coloque sua foto real na mesma pasta com o MESMO NOME e extensao .jpg
+Exemplo: miojo.jpg substitui miojo.svg automaticamente.
+Nomes: jantar, miojo, pizza, cerveja, sorvete, cafe, louca, spa, sol, aviao (presentes)
+       g1 a g5 (galeria)
+
+O QUE TROCAR NO index.html (procure no codigo):
+- Textos da secao "Nossa historia"
+- Chave PIX: procure por "Chave PIX: em breve"
+- WhatsApp da confirmacao: 5519992934905
+- Valores e nomes dos presentes
+
+MURAL DE RECADOS (compartilhado entre todos os visitantes)
+Funciona com Firebase (gratuito). Passo a passo:
+1. Em console.firebase.google.com crie um projeto.
+2. Build > Authentication > Sign-in method: ative "Anonimo" e "Google".
+3. Build > Realtime Database > criar banco (modo bloqueado).
+4. Na aba Regras do banco, cole o conteudo de firebase-regras.json e troque SEU_EMAIL@gmail.com pelo seu e-mail do Google. Publique.
+5. Configuracoes do projeto > Seus apps > Web: copie o firebaseConfig e cole em index.html na constante FB (procure por apiKey).
+6. No index.html, na constante OWNER_EMAIL, coloque o mesmo e-mail.
+7. Hospede o site (o dominio precisa estar em Authentication > Settings > Dominios autorizados).
+Regras: qualquer visitante publica e le; so quem escreveu (naquele aparelho) ou voce (link "Sou o dono do site" no fim do mural, entrando com o Google) apaga.
+Sem configurar o Firebase, o mural funciona em modo de teste (so no proprio aparelho).
+
+A pasta assets/flores tem as 14 flores em aquarela (webp, fundo transparente).
