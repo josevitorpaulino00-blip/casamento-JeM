@@ -102,6 +102,7 @@ nav{overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav
 @media(max-width:760px){nav{padding:6px 6px 6px 14px;gap:0}nav a{font-size:.82rem;padding:7px 8px}nav .btn{padding:8px 12px;font-size:.8rem;margin-left:4px}nav b{font-size:1.6rem;margin-right:4px}.gal{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}.gal .t{grid-row:auto}.gal .w{grid-column:auto}.gal div:last-child{grid-column:span 2}}
 @media(max-width:480px){nav b{display:none}nav{padding-left:6px}.dk{display:none}}
 .ch small .nm{font:400 1.6rem/1 var(--serif);letter-spacing:.03em}.nt .rv{transform:none!important;transition:none!important}
+@media(max-width:860px){.st{display:block}.st .l{position:sticky;top:calc(74px + env(safe-area-inset-top,0px));z-index:6;padding:10px 0 12px;background:var(--bg);box-shadow:0 14px 14px -10px var(--bg)}.st .l h2{font-size:1.7rem}.st .l .tag{margin-bottom:8px;padding:5px 12px;font-size:.62rem}.st .l p{margin-top:6px;font-size:.82rem;line-height:1.4}.st .l .prog{margin-top:10px}.st>div:last-child{margin-top:18px}}
 </style>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
 </head>
@@ -218,7 +219,7 @@ nav{overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}nav
  <div class="wrap"><div class="rs rv">
   <div class="l"><span class="tag">Até 1º de março</span><h2>Você vai <span class="gt">estar com a gente?</span></h2><p>Sua resposta chega direto no nosso WhatsApp.</p></div>
   <form id="f">
-   <input id="n" placeholder="Seu nome completo" required aria-label="Nome">
+   <input id="n" placeholder="Seu nome e o de quem estará com você" maxlength="120" required aria-label="Seu nome e o de quem estará com você">
    <select id="q" aria-label="Pessoas"><option>1 pessoa</option><option>2 pessoas</option><option>3 pessoas</option><option>4 pessoas</option></select>
    <select id="s" aria-label="Resposta"><option>Sim, estarei lá!</option><option>Infelizmente não poderei ir</option></select>
    <textarea id="m" rows="3" placeholder="Deixe um recado para os noivos" aria-label="Recado"></textarea>
@@ -246,7 +247,7 @@ function blocks(el,s){const sr=el.getBoundingClientRect(),out=[],pad=12;
  const add=r=>{if(r.width>0&&r.height>0)out.push([r.left-sr.left-pad,r.top-sr.top-pad,r.right-sr.left+pad,r.bottom-sr.top+pad])};
  el.querySelectorAll('h1,h2,h3,p,small,.tag,.mst,.own').forEach(e=>{const g=document.createRange();g.selectNodeContents(e);add(g.getBoundingClientRect())});
  el.querySelectorAll('.btn,.bc,.gf,.ch,.cd div,form,.rs,.gal div,.ev,.prog,.mw,input,textarea,select').forEach(e=>add(e.getBoundingClientRect()));
- if(s==='#historia'){const l=el.querySelector('.st .l');if(l){const r=l.getBoundingClientRect();out.push([r.left-sr.left-pad,0,r.right-sr.left+pad,el.offsetHeight])}}
+ if(s==='#historia'&&innerWidth>860){const l=el.querySelector('.st .l');if(l){const r=l.getBoundingClientRect();out.push([r.left-sr.left-pad,0,r.right-sr.left+pad,el.offsetHeight])}}
  return out}
 function place(){document.body.classList.add('nt');$$('.fl.s').forEach(e=>e.remove());sd=11;let an0=0;
  ['#hero','#historia','#dia','#galeria','#presentes','#mural','#rsvp','#foot'].forEach(s=>{const el=$(s),W=el.offsetWidth,H=el.offsetHeight,P=[],BL=blocks(el,s),n=Math.round(W*H/(mob?55000:30000));
@@ -277,7 +278,7 @@ $$('[data-g]').forEach(b=>b.onclick=()=>{$('#gn').textContent=b.dataset.g;$('#mo
 $('#cl').onclick=()=>$('#modal').classList.remove('on');$('#modal').onclick=e=>{if(e.target.id==='modal')$('#modal').classList.remove('on')};
 $('#copy').onclick=()=>{try{navigator.clipboard.writeText($('#key').textContent);$('#copy').textContent='Copiado!'}catch(e){$('#copy').textContent='Selecione e copie'}};
 $('#f').onsubmit=e=>{e.preventDefault();const n=$('#n').value,m=$('#m').value;
- open('https://wa.me/5519992934905?text='+encodeURIComponent(`Olá! Aqui é ${n}. ${$('#s').value} (${$('#q').value}).${m?' Recado: '+m:''}`),'_blank')};
+ open('https://wa.me/5519992934905?text='+encodeURIComponent(`Olá! Confirmação de presença de ${n}. ${$('#s').value} (${$('#q').value}).${m?' Recado: '+m:''}`),'_blank')};
 
 const BK='firebase',FB={apiKey:"",authDomain:"",databaseURL:"",projectId:"",appId:""},OWNER_EMAIL="" /* coloque aqui o seu e-mail do Google */;
 const wt=(ms,p)=>Promise.race([p,new Promise(r=>setTimeout(()=>r(null),ms))]);
